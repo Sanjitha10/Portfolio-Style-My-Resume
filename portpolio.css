@@ -1,0 +1,45 @@
+body{
+    color:black;
+    background-color: white;
+}
+.port{
+    color: black;
+    background-color: white;
+    /* display: inline-block; */
+    border: 5px;
+    margin: 5px;
+    padding: 1px;
+    border-radius: 5px;
+}
+.porth1{
+    color: black;
+    background-color: white;
+}
+.git{
+    color: black;
+    text-decoration: none;
+}
+.linkdin{
+    color: black;
+    text-decoration: none;
+}
+.div{
+    display: flex;
+    margin-top: 5px;
+}
+
+.button{
+    color: pink;
+    background-color: darkblue;
+    text-decoration: none;
+    border: 10px;
+    border-radius: 5px;
+    margin: 5px;
+    padding: 8px;
+
+}
+.button:hover{
+    color: darkblue;
+    background-color: pink;
+    
+}
